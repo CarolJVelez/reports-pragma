@@ -26,15 +26,15 @@ springdoc:
     path: "/swagger-ui.html"
 
 jwt:
-  secret: "${JWT_SECRET:a-string-secret-at-least-256-bits-long}"
+  secret: "${JWT_SECRET}"
 
 aws:
-  region: "${ADAPTER_SQS_REGION:us-east-1}"
+  region: "${ADAPTER_SQS_REGION}"
 
 entrypoint:
   sqs:
-    region: "${ADAPTER_SQS_REGION:us-east-1}"
-    queueUrl: "${ENTRYPOINT_SQS_NOTIFICATIONSQUEUEURL: https://sqs.us-east-1.amazonaws.com/322814420128/loan-reports}"
+    region: "${ADAPTER_SQS_REGION}"
+    queueUrl: "${ENTRYPOINT_SQS_NOTIFICATIONSQUEUEURL}"
     waitTimeSeconds: 20
     maxNumberOfMessages: 10
     visibilityTimeoutSeconds: 60

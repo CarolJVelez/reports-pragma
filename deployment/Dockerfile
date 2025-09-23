@@ -13,6 +13,6 @@ RUN addgroup -S app && adduser -S app -G app
 WORKDIR /app
 COPY --from=build /workspace/applications/app-service/build/libs/reports.jar /app/app.jar
 ENV JAVA_OPTS="-XX:MaxRAMPercentage=70 -Djava.security.egd=file:/dev/./urandom"
-EXPOSE 8082
+EXPOSE 8083
 USER app
 ENTRYPOINT ["sh","-c","java $JAVA_OPTS -jar /app/app.jar"]
